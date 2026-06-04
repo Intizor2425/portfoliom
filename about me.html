@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ravshanova Intizor - Portfolio</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+            min-height: 100vh;
+            background:
+                radial-gradient(circle at top, rgba(0, 255, 255, 0.15), transparent 40%),
+                radial-gradient(circle at bottom, rgba(255, 0, 180, 0.10), transparent 40%),
+                url("https://static.tildacdn.com/tild3737-6161-4466-a234-323933613232/2726568-01-01.png") center/cover no-repeat;
+            filter: brightness(0.8);
+        }
+
+        .resume-container {
+            display: flex;
+            width: 1000px;
+            background: #ffffff;
+            box-shadow: 0 4px 15px rgb(13, 6, 80);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .left-panel {
+            width: 35%;
+            background-color: #130c43;
+            color: #ffffff;
+            padding: 40px 30px;
+        }
+
+        .profile-container {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #2ecc71;
+            object-fit: cover;
+            margin-bottom: 20px;
+            margin-left: 70px;
+        }
+
+        .profile-container h1 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .profile-container .title {
+            font-size: 13px;
+            color: #2ecc71;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .meta-info {
+            font-size: 13px;
+            color: #bdc3c7;
+            margin-top: 5px;
+        }
+
+        .left-section {
+            margin-bottom: 35px;
+        }
+
+        .left-section h3 {
+            font-size: 15px;
+            text-transform: uppercase;
+            color: #2ecc71;
+            border-bottom: 1px solid #34495e;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .contact-text {
+            font-size: 13px;
+            color: #ecf0f1;
+            margin-bottom: 12px;
+        }
+
+        .contact-text a {
+            color: #ecf0f1;
+            text-decoration: none;
+        }
+
+        .skill-box {
+            margin-bottom: 15px;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        .progress-bar-bg {
+            background: #34495e;
+            height: 5px;
+            border-radius: 2px;
+            width: 100%;
+        }
+
+        .progress-bar-fill {
+            background: #2ecc71;
+            height: 100%;
+            border-radius: 2px;
+        }
+
+        .hobby-para {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #ecf0f1;
+            text-align: justify;
+        }
+
+        .right-panel {
+            width: 65%;
+            padding: 50px 40px;
+            background: #ffffff;
+        }
+
+        .right-section {
+            margin-bottom: 40px;
+        }
+
+        .right-section h2 {
+            font-size: 20px;
+            color: #1a252f;
+            text-transform: uppercase;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .about-para {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #555555;
+            text-align: justify;
+        }
+
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .project-item {
+            padding-left: 15px;
+            border-left: 3px solid #1a252f;
+        }
+
+        .project-header {
+            font-weight: bold;
+            color: #1a252f;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .project-desc {
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .project-btn {
+            font-size: 13px;
+            color: #2ecc71;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-btn:hover {
+            text-decoration: underline;
+        }
+
+        .edu-item {
+            margin-bottom: 25px;
+        }
+
+        .edu-title {
+            font-weight: bold;
+            color: #1a252f;
+            font-size: 15px;
+        }
+
+        .edu-place {
+            font-size: 13px;
+            color: #2ecc71;
+            font-weight: bold;
+            margin: 3px 0;
+        }
+
+        .edu-desc {
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.5;
+        }
+
+        .cert-link {
+            font-size: 12px;
+            color: #2ecc71;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        .cert-link:hover {
+            text-decoration: underline;
+        }
+
+        .certificates-section {
+            padding: 40px;
+            background: #f5f5f5;
+        }
+
+        .certificates-section h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .certificates {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+
+        .card {
+            min-width: 250px;
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            flex-shrink: 0;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .card a {
+            color: purple;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .card img {
+            width: 250px;
+            height: 200px;
+        }
+
+        @media (max-width: 800px) {
+            .resume-container {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .left-panel,
+            .right-panel {
+                width: 100%;
+            }
+        }
+
+       
+
+        .btn {
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .lang-btn {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .lang-btn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="resume-container">
+
+        <div class="left-panel">
+            <div class="profile-container">
+                <img src="mening-rasmim.jpg" alt="Ravshanova Intizor" class="profile-img">
+                <h1>Ravshanova Intizor</h1>
+                <div class="title">Frontend Dasturchi</div>
+                <div class="meta-info">📅 18.05.2012 (7-sinf)</div>
+                <div class="meta-info">📍 Xiva shahar, O'zbekiston</div>
+            </div>
+            <div class="left-section">
+                <h3>Aloqa</h3>
+                <div class="contact-text">📞 +998 99 212 24 25</div>
+                <div class="contact-text">✉️ intizor2425@gmail.com</div>
+                <div class="contact-text">💻 <a href="https://github.com" target="_blank">github.com/Intizor2425</a>
+                </div>
+            </div>
+            <div class="left-section">
+                <h3>Ko'nikmalar</h3>
+                <div class="skill-box">
+                    <div class="skill-name"><span>HTML</span><span>97%</span></div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 97%;"></div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name"><span>CSS</span><span>95%</span></div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name"><span>Tailwind CSS</span><span>90%</span></div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name"><span>Bootstrap</span><span>70%</span></div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 70%;"></div>
+                    </div>
+                </div>
+                <div class="skill-box">
+                    <div class="skill-name"><span>GitHub</span><span>40%</span></div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 40%;"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="left-section">
+                <h3>Bo'sh vaqtimda</h3>
+                <p class="hobby-para">
+                    Asosan yangi texnologiyalar va dasturlash bo‘yicha videolar ko‘raman. Turli kichik loyihalar qilib,
+                    amaliyot orqali bilimimni oshirishga harakat qilyapman. Bundan tashqari, kitob o‘qish va ingliz
+                    tilini o‘rganish bilan shug‘ullanaman. Ba’zan do‘stlarim bilan sport o‘ynab, dam olaman. Yangi
+                    g‘oyalar ustida ishlash va o‘zimni rivojlantirish menga motivatsiya beradi.
+                </p>
+            </div>
+            <a href="index.html">Orqaga qayting ↩</a>
+        </div>
+        <div class="right-panel">
+            
+            <div class="right-section">
+                <h2>Men haqimda</h2>
+                <p class="about-para">
+                    Dasturlashga qiziqishim yoshligimdan texnologiyalarga bo‘lgan havasim orqali boshlangan. Avval
+                    internetdagi oddiy videolar va kurslar orqali o‘rganishni boshladim. Kod yozish jarayoni va yangi
+                    narsalar yaratish menga juda qiziq tuyuldi. Hozirda bilimlarimni oshirib, zamonaviy texnologiyalarni
+                    o‘rganishga harakat qilyapman. Kelajakda kuchli dasturchi bo‘lib, foydali loyihalar yaratishni,
+                    xalqaro IT kompaniyalarda ishlash va katta tajriba orttirishni maqsad qilganman.
+                </p>
+            </div>
+            <div class="right-section">
+                <h2>Mening Loyihalarim</h2>
+                <div class="project-list">
+                    <div class="project-item">
+                        <div class="project-header">Planto 🪴</div>
+                        <div class="project-desc">O'simliklar va tabiat ixlosmandlari uchun chiroyli interfeysga ega
+                            veb-sayt.</div>
+                        <a href="https://planto-loyiha.netlify.app/" target="_blank" class="project-btn">Saytni ko'rish
+                            →</a>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-header">Smart Home 🏠</div>
+                        <div class="project-desc">Aqlli uy tizimlari boshqaruvi va monitoringi uchun yaratilgan
+                            zamonaviy konsepsiyali loyiha.</div>
+                        <a href="https://smart-home-loyiha.netlify.app/" target="_blank" class="project-btn">Saytni
+                            ko'rish →</a>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-header">Global Top Chart Hits 🎵</div>
+                        <div class="project-desc">Dunyo bo'yicha eng ommabop musiqiy xitlar to'plami va musiqiy
+                            platforma interfeysi.</div>
+                        <a href="https://global-top-chart-hits.netlify.app/" target="_blank" class="project-btn">Saytni
+                            ko'rish →</a>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-header">E-EduPath 📚</div>
+                        <div class="project-desc">Onlayn ta'lim va o'quv yo'nalishlarini rivojlantirishga mo'ljallangan
+                            zamonaviy platforma.</div>
+                        <a href="https://e-edupath.netlify.app/" target="_blank" class="project-btn">Saytni ko'rish
+                            →</a>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-header">Cyber Arcade Pro 🎮</div>
+                        <div class="project-desc">Geymerlar va o'yin ixlosmandlari uchun tayyorlangan kiber-olam va
+                            o'yin platformasi loyihasi.</div>
+                        <a href="https://cyber-arcade-pro.netlify.app/" target="_blank" class="project-btn">Saytni
+                            ko'rish →</a>
+                    </div>
+                </div>
+            </div>
+            <section class="certificates-section">
+                <h2>Mening Sertifikatlarim</h2>
+
+                <div class="certificates">
+
+                    <div class="card">
+
+                        <img src="sertifikat1.jpg" alt="">
+                        <h3>Google AI Professional Certificate</h3>
+                        <p>Google (via Coursera) - 2026</p>
+                        <div class="flex gap-2">
+                            <button onclick="openModal('sertifikat1.jpg')"
+                                class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                                KO'RISH</button>
+                            <a href="https://coursera.org/verify/professional-cert/KSAGCGQ83IAM" target="_blank"
+                                class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                                HAVOLA</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="sertifikat2.jpg" alt="">
+                        <h3>Google AI Essentials</h3>
+                        <p>Google (via Coursera) - 2026</p>
+                        <div class="flex gap-2">
+                            <button onclick="openModal('sertifikat2.jpg')"
+                                class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                                KO'RISH</button>
+                            <a href="https://coursera.org/verify/specialization/M6ETXLX6JH0S" target="_blank"
+                                class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                                HAVOLA</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="sertifikat3.jpg" alt="">
+                        <h3>Generative AI for Educators</h3>
+                        <p>IBM (via Coursera) - 2026</p>
+                        <div class="flex gap-2">
+                            <button onclick="openModal('sertifikat3.jpg')"
+                                class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                                KO'RISH</button>
+                            <a href="https://coursera.org/verify/specialization/00FY2XMJ10DH" target="_blank"
+                                class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                                HAVOLA</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="sertifikat4.jpg" alt="">
+                        <h3>Generative AI Automation</h3>
+                        <p>Vanderbilt University - 2026</p>
+                        <div class="flex gap-2">
+                            <button onclick="openModal('sertifikat4.jpg')"
+                                class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                                KO'RISH</button>
+                            <a href="https://coursera.org/verify/specialization/C258XPIAZKVB" target="_blank"
+                                class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                                HAVOLA</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="sertifikat5.jpg" alt="">
+                        <h3>ChatGPT for Project Management</h3>
+                        <p>Vanderbilt University - 2026</p>
+                        <div class="flex gap-2">
+                            <button onclick="openModal('sertifikat5.jpg')"
+                                class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                                KO'RISH</button>
+                            <a href="https://coursera.org/verify/specialization/6I474VK8DN5V" target="_blank"
+                                class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                                HAVOLA</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+    </div>
+
+    <div id="certModal" class="fixed inset-0 bg-black/90 hidden flex items-center justify-center z-50 p-4">
+        <div
+            class="relative max-w-4xl w-full border-2 border-cyan-400 shadow-[0_0_40px_#00d4ff] rounded-xl bg-gray-900 p-2">
+            <button onclick="closeModal()"
+                class="absolute -top-12 right-0 text-white text-4xl hover:text-red-500">&times;</button>
+            <img id="modalImg" src="" class="w-full h-auto rounded-lg">
+        </div>
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modalImg').src = src;
+            document.getElementById('certModal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('certModal').classList.add('hidden');
+        }
+    </script>
+    
+</body>
+
+</html>

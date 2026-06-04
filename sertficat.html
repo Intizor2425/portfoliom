@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTIZOR.EXE | Sertifikatlar Galereyasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #05070a;
+            color: white;
+            font-family: 'Rajdhani', sans-serif;
+            background: radial-gradient(circle at top, rgba(0, 255, 255, 0.15), transparent 40%),
+                radial-gradient(circle at bottom, rgba(255, 0, 180, 0.10), transparent 40%),
+                url("https://static.tildacdn.com/tild3737-6161-4466-a234-323933613232/2726568-01-01.png") center/cover no-repeat;
+        }
+
+        .cert-card {
+            background: rgba(10, 15, 30, 0.6);
+            border: 1px solid #00d4ff;
+            transition: all 0.5s;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-10px);
+            border-color: #00ff9d;
+            box-shadow: 0 10px 30px rgba(0, 255, 157, 0.3);
+        }
+
+        .neon-glow {
+            text-shadow: 0 0 10px #00d4ff;
+        }
+    </style>
+</head>
+
+<body class="p-10 md:p-20">
+
+    <section class="max-w-7xl mx-auto">
+        <h2
+            class="text-4xl text-center text-cyan-400 font-bold mb-20 uppercase tracking-[0.2em] font-[Orbitron] neon-glow">
+            Sertifikatlar & Yutuqlar</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <div class="cert-card p-6 rounded-xl group">
+                <div class="overflow-hidden mb-6 rounded-lg"><img src="sertifikat3.jpg"
+                        class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <h3 class="text-xl font-bold mb-1 text-white">Google AI Professional</h3>
+                <p class="text-cyan-400 text-sm mb-4">Google (via Coursera) - 2026</p>
+                <div class="flex gap-2">
+                    <button onclick="openModal('sertifikat3.jpg')"
+                        class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                        KO'RISH</button>
+                    <a href="https://coursera.org/verify/professional-cert/KSAGCGQ83IAM" target="_blank"
+                        class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                        HAVOLA</a>
+                </div>
+            </div>
+
+            <div class="cert-card p-6 rounded-xl group">
+                <div class="overflow-hidden mb-6 rounded-lg"><img src="sertifikat4.jpg"
+                        class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <h3 class="text-xl font-bold mb-1 text-white">Google AI Essentials</h3>
+                <p class="text-cyan-400 text-sm mb-4">Google (via Coursera) - 2026</p>
+                <div class="flex gap-2">
+                    <button onclick="openModal('sertifikat4.jpg')"
+                        class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                        KO'RISH</button>
+                    <a href="https://coursera.org/verify/specialization/M6ETXLX6JH0S" target="_blank"
+                        class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                        HAVOLA</a>
+                </div>
+            </div>
+
+            <div class="cert-card p-6 rounded-xl group">
+                <div class="overflow-hidden mb-6 rounded-lg"><img src="sertifikat5.jpg"
+                        class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <h3 class="text-xl font-bold mb-1 text-white">Generative AI for Educators</h3>
+                <p class="text-cyan-400 text-sm mb-4">IBM (via Coursera) - 2026</p>
+                <div class="flex gap-2">
+                    <button onclick="openModal('sertifikat5.jpg')"
+                        class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                        KO'RISH</button>
+                    <a href="https://coursera.org/verify/specialization/00FY2XMJ10DH" target="_blank"
+                        class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                        HAVOLA</a>
+                </div>
+            </div>
+
+            <div class="cert-card p-6 rounded-xl group">
+                <div class="overflow-hidden mb-6 rounded-lg"><img src="sertifikat1.jpg"
+                        class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <h3 class="text-xl font-bold mb-1 text-white">Generative AI Automation</h3>
+                <p class="text-cyan-400 text-sm mb-4">Vanderbilt University - 2026</p>
+                <div class="flex gap-2">
+                    <button onclick="openModal('sertifikat1.jpg')"
+                        class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                        KO'RISH</button>
+                    <a href="https://coursera.org/verify/specialization/C258XPIAZKVB" target="_blank"
+                        class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                        HAVOLA</a>
+                </div>
+            </div>
+
+            <div class="cert-card p-6 rounded-xl group">
+                <div class="overflow-hidden mb-6 rounded-lg"><img src="sertifikat2.jpg"
+                        class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <h3 class="text-xl font-bold mb-1 text-white">ChatGPT for PM</h3>
+                <p class="text-cyan-400 text-sm mb-4">Vanderbilt University - 2026</p>
+                <div class="flex gap-2">
+                    <button onclick="openModal('sertifikat2.jpg')"
+                        class="flex-1 border border-cyan-400 text-cyan-400 py-2 rounded-lg hover:bg-cyan-400 hover:text-black">⚡
+                        KO'RISH</button>
+                    <a href="https://coursera.org/verify/specialization/6I474VK8DN5V" target="_blank"
+                        class="flex-1 bg-pink-600 text-white py-2 text-center rounded-lg hover:shadow-[0_0_15px_#db2777]">🔗
+                        HAVOLA</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="certModal" class="fixed inset-0 bg-black/90 hidden flex items-center justify-center z-50 p-4">
+        <div
+            class="relative max-w-4xl w-full border-2 border-cyan-400 shadow-[0_0_40px_#00d4ff] rounded-xl bg-gray-900 p-2">
+            <button onclick="closeModal()"
+                class="absolute -top-12 right-0 text-white text-4xl hover:text-red-500">&times;</button>
+            <img id="modalImg" src="" class="w-full h-auto rounded-lg">
+        </div>
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modalImg').src = src;
+            document.getElementById('certModal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('certModal').classList.add('hidden');
+        }
+    </script>
+</body>
+
+</html>

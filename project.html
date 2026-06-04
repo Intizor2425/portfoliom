@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intizor | Cyber Projects Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --cyber-blue: #00d4ff;
+            --cyber-pink: #ff0055;
+            --bg-dark: #02050a;
+        }
+        body { 
+            background-color: var(--bg-dark); 
+            color: white; 
+            font-family: 'Rajdhani', sans-serif; 
+            overflow-x: hidden;
+            margin: 0;
+             background:
+                radial-gradient(circle at top, rgba(0, 255, 255, 0.15), transparent 40%),
+                radial-gradient(circle at bottom, rgba(255, 0, 180, 0.10), transparent 40%),
+                url("https://static.tildacdn.com/tild3737-6161-4466-a234-323933613232/2726568-01-01.png") center/cover no-repeat;
+            filter: brightness(0.8);
+        }
+        .header-font { font-family: 'Orbitron', sans-serif; tracking-widest; }
+
+        /* Harakatlanuvchi fon (Stars & Dust) */
+        .cyber-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 10px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 5px),
+                radial-gradient(rgba(0, 212, 255, 0.1), transparent 40%),
+                radial-gradient(rgba(255, 0, 85, 0.1), transparent 40%);
+            background-size: 550px 550px, 350px 350px, 100% 100%, 100% 100%;
+            background-position: 0 0, 40px 60px, 0 0, 100% 100%;
+            animation: bgMove 30s linear infinite;
+            opacity: 0.6; z-index: -1;
+        }
+        @keyframes bgMove {
+            from { background-position: 0 0, 40px 60px, 0 0, 100% 100%; }
+            to { background-position: 550px 550px, 390px 410px, 0 0, 100% 100%; }
+        }
+
+        /* Premium Kiber Karta (Advanced Styling) */
+        .cyber-card-wrapper {
+            perspective: 1000px; /* 3D effekt uchun */
+        }
+        .cyber-card { 
+            background: rgba(5, 10, 20, 0.8);
+            border: 2px solid var(--cyber-blue); 
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.320, 1);
+            transform-style: preserve-3d;
+            position: relative;
+            overflow: hidden;
+        }
+        /* Neon Glow effekti (Hover) */
+        .cyber-card-wrapper:hover .cyber-card { 
+            transform: rotateY(5deg) rotateX(2deg) translateY(-10px);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 0 60px rgba(0, 212, 255, 0.2);
+            border-color: #fff;
+        }
+        /* Kartaning ichki yoritilishi */
+        .cyber-card::after {
+            content: '';
+            position: absolute; top: -100%; left: -100%; width: 300%; height: 300%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 50%);
+            transition: all 0.8s;
+            pointer-events: none;
+        }
+        .cyber-card-wrapper:hover .cyber-card::after {
+            top: -50%; left: -50%;
+        }
+
+        /* Tugma (Advanced Neon) */
+        .cyber-btn {
+            position: relative; padding: 10px 25px;
+            color: var(--cyber-blue); text-transform: uppercase;
+            font-weight: bold; font-family: 'Orbitron', sans-serif;
+            background: transparent; border: 2px solid var(--cyber-blue);
+            overflow: hidden; transition: 0.3s;
+            cursor: pointer;
+        }
+        .cyber-btn::before {
+            content: ''; position: absolute; top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0,212,255,0.4), transparent);
+            transition: 0.5s;
+        }
+        .cyber-btn:hover::before { left: 100%; }
+        .cyber-btn:hover {
+            color: white;
+            background-color: var(--cyber-blue);
+            box-shadow: 0 0 20px var(--cyber-blue);
+        }
+
+        /* Neon matn */
+        .neon-text-blue { text-shadow: 0 0 10px var(--cyber-blue), 0 0 20px var(--cyber-blue); }
+    </style>
+</head>
+<body class="p-10 md:p-20 relative">
+
+    <div class="cyber-bg"></div>
+
+    <header class="text-center mb-24 relative">
+        <h1 class="header-font text-5xl font-bold uppercase tracking-[0.3em] neon-text-blue mb-4">
+            Intellect Projects Hub
+        </h1>
+        <p class="text-gray-400 text-lg uppercase tracking-wider">Tizimga yuklangan foydalanuvchi loyihalari [5/5]</p>
+        <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-48 h-1 bg-cyan-500 rounded-full"></div>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 max-w-7xl mx-auto">
+        
+        <div class="cyber-card-wrapper group">
+            <div class="cyber-card p-10 flex flex-col items-center justify-between h-full rounded-lg">
+                <div class="text-center">
+                    <h2 class="header-font text-3xl font-bold text-white group-hover:text-cyan-400 transition mb-4">Planto</h2>
+                    <p class="text-gray-400 mb-10 text-base leading-relaxed">Ekologik muvozanat va o'simliklar parvarishi uchun innovatsion veb-tizim.</p>
+                </div>
+                <a href="https://planto-loyiha.netlify.app/" target="_blank" class="cyber-btn mt-auto">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="cyber-card-wrapper group">
+            <div class="cyber-card p-10 flex flex-col items-center justify-between h-full rounded-lg border-pink-500" style="border-color: var(--cyber-pink); box-shadow: 0 0 10px rgba(255,0,85,0.2);">
+                <div class="text-center">
+                    <h2 class="header-font text-3xl font-bold text-white group-hover:text-pink-400 transition mb-4">Smart Home</h2>
+                    <p class="text-gray-400 mb-10 text-base leading-relaxed">Aqlli uy qurilmalarini masofadan boshqarish va monitoring qilish interfeysi.</p>
+                </div>
+                <a href="https://smart-home-loyiha.netlify.app/" target="_blank" class="cyber-btn" style="color: var(--cyber-pink); border-color: var(--cyber-pink);">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="cyber-card-wrapper group">
+            <div class="cyber-card p-10 flex flex-col items-center justify-between h-full rounded-lg">
+                <div class="text-center">
+                    <h2 class="header-font text-3xl font-bold text-white group-hover:text-cyan-400 transition mb-4">Global Chart</h2>
+                    <p class="text-gray-400 mb-10 text-base leading-relaxed">Dunyo miqyosidagi musiqa hit-paradlari va statistik ma'lumotlar platformasi.</p>
+                </div>
+                <a href="https://global-top-chart-hits.netlify.app/" target="_blank" class="cyber-btn">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="cyber-card-wrapper group">
+            <div class="cyber-card p-10 flex flex-col items-center justify-between h-full rounded-lg">
+                <div class="text-center">
+                    <h2 class="header-font text-3xl font-bold text-white group-hover:text-cyan-400 transition mb-4">E-EduPath</h2>
+                    <p class="text-gray-400 mb-10 text-base leading-relaxed">Kelajak ta'limi: Onlayn kurslar va individual rivojlanish yo'llari.</p>
+                </div>
+                <a href="https://e-edupath.netlify.app/" target="_blank" class="cyber-btn">Ko'rish</a>
+            </div>
+        </div>
+
+        <div class="cyber-card-wrapper group">
+            <div class="cyber-card p-10 flex flex-col items-center justify-between h-full rounded-lg border-pink-500" style="border-color: var(--cyber-pink); box-shadow: 0 0 10px rgba(255,0,85,0.2);">
+                <div class="text-center">
+                    <h2 class="header-font text-3xl font-bold text-white group-hover:text-pink-400 transition mb-4">Cyber Arcade</h2>
+                    <p class="text-gray-400 mb-10 text-base leading-relaxed">Interaktiv kiber-o'yinlar, turnirlar va kiber-sport olami.</p>
+                </div>
+                <a href="https://cyber-arcade-pro.netlify.app/" target="_blank" class="cyber-btn" style="color: var(--cyber-pink); border-color: var(--cyber-pink);">Ko'rish</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="mt-32 text-center text-gray-600 text-sm header-font tracking-widest uppercase">
+        INTIZOR.EXE [Tizim Statusi: Faol] - 2026
+    </footer>
+
+</body>
+</html>
